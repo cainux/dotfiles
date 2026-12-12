@@ -2,8 +2,6 @@
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
 
-vim.opt.guicursor = ""
-
 -- Line numbers, and make them relative
 vim.opt.number = true
 vim.opt.relativenumber = true
@@ -79,13 +77,3 @@ vim.opt.termguicolors = true
 -- I prefer this off
 vim.opt.fixeol = false
 
--- Set cursor to bar in insert mode, block in other modes
-vim.opt.guicursor = {
-  "n-v-c-sm:block", -- normal, visual, command, select mode: block cursor
-  "i-ci-ve:ver25",  -- insert, command-line insert, visual-exclude: vertical bar (25% width)
-  "r-cr-o:hor20",   -- replace, command-line replace, operator-pending: horizontal bar (20% height)
-}
-
-vim.api.nvim_create_autocmd("VimLeave", {
-  command = "set guicursor=a:ver20"
-})

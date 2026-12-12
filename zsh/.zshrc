@@ -136,8 +136,6 @@ precmd() {
   print -Pn "\e]2;${PWD##*/}\a"
 }
 
-# Sets cursor to a vertical bar
-echo -ne "\033[6 q"
 export PATH="$HOME/.local/bin:$PATH"
 
 # Worktree aliases from https://gist.github.com/dhh/18575558fc5ee10f15b6cd3e108ed844
