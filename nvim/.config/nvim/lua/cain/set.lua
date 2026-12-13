@@ -25,6 +25,9 @@ vim.opt.undofile = true
 vim.opt.ignorecase = true
 vim.opt.smartcase = true
 
+-- Match the rounded border on the hover popup
+vim.diagnostic.config { float = { border = "rounded" } }
+
 -- Signcolumn on by default
 vim.opt.signcolumn = "yes"
 
